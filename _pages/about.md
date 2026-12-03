@@ -29,7 +29,7 @@ My research focuses on **privacy-preserving large language models**, especially 
 {% endfor %}
 
 ## Academic Service
-* **Journal Reviewer:** IEEE Open Journal of Intelligent Transportation Systems
+* **Journal Reviewer:** IEEE Transactions on Dependable and Secure Computing, IEEE Open Journal of Intelligent Transportation Systems
 * **Conference Reviewer:** NeurIPS 2026
 
 # 🎓 Education
